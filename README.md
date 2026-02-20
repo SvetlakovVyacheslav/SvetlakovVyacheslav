@@ -1,6 +1,6 @@
-### Hi there! I'm [Ваше Имя] 👋
+### Hi there! I'm Vyacheslav 👋
 
-I'm a CS student and aspiring Python developer from [Ваш Город]. I'm passionate about coding and currently diving deep into backend development with a focus on Telegram bots.
+I'm a CS student and aspiring Python developer from Perm. I'm passionate about coding and currently diving deep into backend development with a focus on Telegram bots.
 
 #### 🚀 About Me
 
@@ -28,7 +28,7 @@ Here’s what I'm learning and working with:
 
 #### 📫 How to reach me
 
-- Telegram: [@your_telegram_username](https://t.me/your_telegram_username) *(замените на ваш реальный username)*
+- Telegram: [@your_telegram_username](https://t.me/Svetlakov_Vyacheslav) 
 
 #### ⚡ Fun fact
 
