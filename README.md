@@ -28,7 +28,7 @@ Here’s what I'm learning and working with:
 
 #### 📫 How to reach me
 
-- Telegram: [@your_telegram_username](https://t.me/Svetlakov_Vyacheslav) 
+- Telegram: [@Svetlakov_Vyacheslav](https://t.me/Svetlakov_Vyacheslav) 
 
 #### ⚡ Fun fact
 
